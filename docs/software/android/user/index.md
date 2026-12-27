@@ -8,7 +8,7 @@ parent: User Guide
 
 # User Guide
 
-Documentation for using the Meshtastic Android and Desktop app.
+Documentation for using the Meshtastic Android, Desktop and web app.
 
 ## What's New in the Docs
 
@@ -18,23 +18,21 @@ Documentation for using the Meshtastic Android and Desktop app.
 Keep the last 5–8 entries and archive older ones by removing them.
 -->
 
-**September 2026** — [Notifications](notifications.md) — A new page lists every notification category, what each opens when tapped, when a message stays quiet, and what a message notification lets you do from the shade or a watch.
+**December 2026** — [Map & Waypoints](map-and-waypoints.md#3d-map-on-android-xr) — On an Android XR headset, tap a node on the terrain table for its card, set the table on a desk, and dock the map, a conversation or a node beside the app.
 
-**September 2026** — [Nodes](nodes.md) — Nodes your node has not heard since its LoRa settings changed now carry an orange marker, a **Hide unheard nodes** filter, and a banner whose **Remove** action deletes them in bulk.
+**December 2026** — [Desktop App](desktop.md) — The map, a conversation or a node opens in its own window, and boards can be pinned on top of other apps.
 
-**September 2026** — [Settings — Radio & User](settings-radio-user.md) — Lockdown's debug-port lock is not reversible from the app, Managed Mode locks the whole configuration list, and the preset list is filtered to what your region permits.
+**December 2026** — [Notifications](notifications.md) — New nodes share one notification that alerts at most once every 15 minutes.
 
-**September 2026** — [Local Mesh Discovery](discovery.md) — Signal colours are relative to the preset's demodulation floor rather than fixed thresholds, and a beacon's broadcast targets always hold at least one row.
+**December 2026** — [Messages & Channels](messages-and-channels.md) — **Mute on radio** in the channel editor silences a channel on the radio and in every app connected to it, except for critical alerts and messages that mention you. The radio also still sounds its bell alerts.
 
-**September 2026** — [Nodes](nodes.md) — Nodes on firmware 2.8 show signed and verified identity icons in place of the PKI lock, and **Signed only** and **Encrypted only** filters join the node list and the map.
+**December 2026** — [Map & Waypoints](map-and-waypoints.md) — the map's AR button opens the camera mesh view and, on phones that support it, **View on a table**, which puts the terrain table on the camera, with line of sight between two nodes and a relay planner; the web app has the map, map layers and the Site Planner.
 
-**September 2026** — [Map & Waypoints](map-and-waypoints.md) — Offline terrain (hillshade and contours) can be downloaded on Google Play, F-Droid, and Desktop.
+**December 2026** — [Getting Started](onboarding.md) — The app works on Google TV with only the remote.
 
-**August 2026** — [Local Mesh Discovery](discovery.md) — Mesh Beacon advertises the region and preset your radio actually uses, requires a region and a standard modem preset before it will broadcast, and hides invitations to channels your radio already has.
+**December 2026** — [Nodes](nodes.md) — **Print label** also prints on a Niimbot B1, as a card on 50 mm wide labels 30 or 80 mm long, or on 50 mm round labels.
 
-**August 2026** — [Map & Waypoints](map-and-waypoints.md) — Filter the map by node role and by how a node was heard, from a new filter sheet.
-
-**August 2026** — [Map & Waypoints](map-and-waypoints.md) — Every map layer and overlay now has its own opacity slider.
+**December 2026** — [Node Metrics](node-metrics.md) — VOC and NOx index readings from Sensirion sensors show as cards and chart series, and the AQI, VOC, NOx and IAQ tiles draw the value on a gradient bar.
 
 <!-- WHATS_NEW_END -->
 
